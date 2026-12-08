@@ -47,6 +47,7 @@
 | [0283-move-zeroes](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0496-next-greater-element-i](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [0605-can-place-flowers](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0605-can-place-flowers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0682-baseball-game](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0704-binary-search/) | Easy |
@@ -318,6 +319,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0011-container-with-most-water/) | Medium |
+| [0605-can-place-flowers](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0605-can-place-flowers/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
