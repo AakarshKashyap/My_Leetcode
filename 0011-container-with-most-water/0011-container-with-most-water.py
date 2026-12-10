@@ -1,16 +1,16 @@
-class Solution(object):
-    def maxArea(self, height):
-        n = len(height)
-        left = 0
-        right = n-1
+class Solution:
+    def maxArea(self, height: list[int]) -> int:
+        l=0
+        r=len(height)-1
         max_area = 0
-        while left < right:
-            area = min(height[left], height[right])*(right - left)
-            max_area = max(max_area, area)
-            if height[left] < height[right]:
-                left += 1
+        while l < r:
+            width = r - l
+            h = min(height[l], height[r])
+            area = width * h
+            max_area = max(area, max_area)
+            if height[l] < height[r]:
+                l += 1
             else:
-                right -= 1
+                r -= 1
         return max_area
-
         
