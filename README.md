@@ -139,6 +139,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1816-truncate-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
+| [2710-remove-trailing-zeros-from-a-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2710-remove-trailing-zeros-from-a-string/) | Easy |
 | [3110-score-of-a-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3110-score-of-a-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
