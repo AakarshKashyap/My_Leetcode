@@ -147,6 +147,7 @@
 | [2678-number-of-senior-citizens](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2710-remove-trailing-zeros-from-a-string/) | Easy |
 | [3110-score-of-a-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3110-score-of-a-string/) | Easy |
+| [3210-find-the-encrypted-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3210-find-the-encrypted-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
