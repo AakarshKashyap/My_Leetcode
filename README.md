@@ -84,6 +84,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
+| [2678-number-of-senior-citizens](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3693-climbing-stairs-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3693-climbing-stairs-ii/) | Medium |
 ## Hash Table
@@ -134,6 +135,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1544-make-the-string-great](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1544-make-the-string-great/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2678-number-of-senior-citizens](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
