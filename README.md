@@ -79,6 +79,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1816-truncate-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -136,6 +137,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1544-make-the-string-great](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1544-make-the-string-great/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1816-truncate-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [3110-score-of-a-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3110-score-of-a-string/) | Easy |
 ## Sorting
