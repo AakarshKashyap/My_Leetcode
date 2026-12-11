@@ -128,6 +128,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0125-valid-palindrome/) | Easy |
+| [0344-reverse-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0709-to-lower-case](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0709-to-lower-case/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -225,6 +226,7 @@
 | [0189-rotate-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0283-move-zeroes/) | Easy |
+| [0344-reverse-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
