@@ -149,6 +149,7 @@
 | [1816-truncate-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2299-strong-password-checker-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2299-strong-password-checker-ii/) | Easy |
+| [2490-circular-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2490-circular-sentence/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2710-remove-trailing-zeros-from-a-string/) | Easy |
 | [3110-score-of-a-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3110-score-of-a-string/) | Easy |
