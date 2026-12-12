@@ -86,6 +86,7 @@
 | [1816-truncate-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
@@ -150,6 +151,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1816-truncate-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1816-truncate-sentence/) | Easy |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2299-strong-password-checker-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2299-strong-password-checker-ii/) | Easy |
 | [2490-circular-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2490-circular-sentence/) | Easy |
