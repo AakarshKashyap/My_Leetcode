@@ -109,6 +109,7 @@
 | [0496-next-greater-element-i](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0525-contiguous-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0771-jewels-and-stones](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0771-jewels-and-stones/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
@@ -144,6 +145,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0434-number-of-segments-in-a-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0434-number-of-segments-in-a-string/) | Easy |
 | [0709-to-lower-case](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0709-to-lower-case/) | Easy |
+| [0771-jewels-and-stones](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0771-jewels-and-stones/) | Easy |
 | [0796-rotate-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0796-rotate-string/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
