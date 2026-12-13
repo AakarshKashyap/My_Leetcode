@@ -150,6 +150,7 @@
 | [0389-find-the-difference](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0389-find-the-difference/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0434-number-of-segments-in-a-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0434-number-of-segments-in-a-string/) | Easy |
+| [0443-string-compression](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0443-string-compression/) | Medium |
 | [0709-to-lower-case](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0709-to-lower-case/) | Easy |
 | [0771-jewels-and-stones](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0771-jewels-and-stones/) | Easy |
 | [0796-rotate-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0796-rotate-string/) | Easy |
@@ -271,6 +272,7 @@
 | [0234-palindrome-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0344-reverse-string/) | Easy |
+| [0443-string-compression](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0443-string-compression/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
