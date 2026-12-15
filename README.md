@@ -70,6 +70,7 @@
 | [0682-baseball-game](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0704-binary-search/) | Easy |
 | [0705-design-hashset](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0705-design-hashset/) | Easy |
+| [0706-design-hashmap](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0706-design-hashmap/) | Easy |
 | [0724-find-pivot-index](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0735-asteroid-collision](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0739-daily-temperatures/) | Medium |
@@ -117,6 +118,7 @@
 | [0525-contiguous-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0705-design-hashset](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0705-design-hashset/) | Easy |
+| [0706-design-hashmap](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0706-design-hashmap/) | Easy |
 | [0771-jewels-and-stones](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0771-jewels-and-stones/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -300,6 +302,7 @@
 | [0206-reverse-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0705-design-hashset](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0705-design-hashset/) | Easy |
+| [0706-design-hashmap](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0706-design-hashmap/) | Easy |
 | [0707-design-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0707-design-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
@@ -308,6 +311,7 @@
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0705-design-hashset](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0705-design-hashset/) | Easy |
+| [0706-design-hashmap](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0706-design-hashmap/) | Easy |
 | [0707-design-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0707-design-linked-list/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
@@ -464,4 +468,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0705-design-hashset](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0705-design-hashset/) | Easy |
+| [0706-design-hashmap](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0706-design-hashmap/) | Easy |
 <!---LeetCode Topics End-->
