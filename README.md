@@ -172,6 +172,7 @@
 | [1816-truncate-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2299-strong-password-checker-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2299-strong-password-checker-ii/) | Easy |
 | [2490-circular-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2490-circular-sentence/) | Easy |
@@ -213,6 +214,7 @@
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1544-make-the-string-great](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1544-make-the-string-great/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -290,6 +292,7 @@
 | [0881-boats-to-save-people](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0881-boats-to-save-people/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Linked List
