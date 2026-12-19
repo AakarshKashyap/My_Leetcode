@@ -17,12 +17,14 @@
 | [1512-number-of-good-pairs](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2235-add-two-integers](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2469-convert-the-temperature/) | Easy |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0389-find-the-difference](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0389-find-the-difference/) | Easy |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -39,6 +41,7 @@
 | [0342-power-of-four](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0509-fibonacci-number](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -367,6 +370,7 @@
 | [1920-build-array-from-permutation](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
