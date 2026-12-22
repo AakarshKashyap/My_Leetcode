@@ -427,6 +427,7 @@
 | [0210-course-schedule-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0802-find-eventual-safe-states](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -458,6 +459,7 @@
 | [0207-course-schedule](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
+| [0802-find-eventual-safe-states](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
@@ -555,14 +557,24 @@
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0210-course-schedule-ii/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0210-course-schedule-ii/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0207-course-schedule/) | Medium |
+## Kosaraju's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Tarjan's SCC Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
 <!---LeetCode Topics End-->
