@@ -83,6 +83,7 @@
 | [0605-can-place-flowers](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0605-can-place-flowers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0682-baseball-game](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0682-baseball-game/) | Easy |
+| [0695-max-area-of-island](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0704-binary-search](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0704-binary-search/) | Easy |
 | [0705-design-hashset](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0706-design-hashmap/) | Easy |
@@ -430,6 +431,7 @@
 | [0210-course-schedule-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0695-max-area-of-island](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0802-find-eventual-safe-states](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -464,6 +466,7 @@
 | [0207-course-schedule](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
+| [0695-max-area-of-island](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0802-find-eventual-safe-states](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -523,6 +526,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [0695-max-area-of-island](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0733-flood-fill/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Quicksort
@@ -543,6 +547,7 @@
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [0695-max-area-of-island](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Timsort
 | Problem Name | Difficulty |
