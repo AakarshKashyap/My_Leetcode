@@ -425,6 +425,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -453,6 +454,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
+| [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -526,6 +528,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Timsort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -543,4 +546,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 <!---LeetCode Topics End-->
