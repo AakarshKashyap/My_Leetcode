@@ -67,6 +67,7 @@
 | [0152-maximum-product-subarray](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0189-rotate-array/) | Medium |
+| [0200-number-of-islands](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -424,6 +425,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0200-number-of-islands](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
@@ -458,6 +460,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0200-number-of-islands](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
@@ -519,6 +522,7 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0733-flood-fill](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0733-flood-fill/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Quicksort
@@ -538,6 +542,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0200-number-of-islands](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Timsort
 | Problem Name | Difficulty |
