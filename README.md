@@ -141,6 +141,7 @@
 | [0706-design-hashmap](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0706-design-hashmap/) | Easy |
 | [0771-jewels-and-stones](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0771-jewels-and-stones/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
@@ -416,6 +417,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -437,6 +439,7 @@
 | [0695-max-area-of-island](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0802-find-eventual-safe-states](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -472,6 +475,7 @@
 | [0695-max-area-of-island](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0802-find-eventual-safe-states](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
@@ -569,6 +573,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
