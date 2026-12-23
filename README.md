@@ -18,6 +18,7 @@
 | [1512-number-of-good-pairs](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2235-add-two-integers](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2469-convert-the-temperature/) | Easy |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/AakarshKashyap/My_Leetcode/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -243,6 +244,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -352,6 +354,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
