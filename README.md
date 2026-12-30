@@ -112,6 +112,7 @@
 | [1920-build-array-from-permutation](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
@@ -145,12 +146,14 @@
 | [1512-number-of-good-pairs](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1512-number-of-good-pairs](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -198,6 +201,7 @@
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AakarshKashyap/My_Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2299-strong-password-checker-ii](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2299-strong-password-checker-ii/) | Easy |
 | [2490-circular-sentence](https://github.com/AakarshKashyap/My_Leetcode/tree/main/2490-circular-sentence/) | Easy |
